@@ -34,8 +34,10 @@ test("Cue follows Accord Manual in the home page icon row", () => {
   const homePage = readFileSync(join(root, "index.html"), "utf8");
   const icons = homePage.match(/<div class="CenteredContainer">([\s\S]*?)<\/div>/)[1];
   assert.match(icons, /href="\/accord-manual\/"[^>]*><img [^>]*><\/a>\s*<a href="\/cue\/"/);
-  assert.match(icons, /src="\.\/cue\/assets\/icon\.png" alt="Cue"/);
-  assert.ok(existsSync(join(root, "cue", "assets", "icon.png")));
+  assert.match(icons, /src="\.\/Static\/cue-glyph\.svg" alt="Cue"/);
+  const glyph = readFileSync(join(root, "Static", "cue-glyph.svg"), "utf8");
+  assert.match(glyph, /fill="white"/);
+  assert.doesNotMatch(glyph, /<rect|<image|background|#c9fa58/i);
 });
 
 test("Cue publishes a landing page, support and privacy policy in both languages", () => {

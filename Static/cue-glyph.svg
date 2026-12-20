@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="140 140 744 744">
+  <path d="M344 255H210V769H344 M680 255H814V769H680"
+        fill="none" stroke="white" stroke-width="76" stroke-linecap="square"/>
+  <path fill="white" d="M400 365C400 334 425 324 448 338L692 484
+    C719 500 719 524 692 540L448 686
+    C425 700 400 690 400 659Z"/>
+</svg>
