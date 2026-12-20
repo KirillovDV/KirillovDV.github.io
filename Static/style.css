@@ -67,11 +67,6 @@ body {
   transform: scale(1.2);
 }
 
-.AccordManualImage {
-  width: min(16vw, 84px);
-  object-fit: contain;
-}
-
 .ContactsBlock {
   margin-top: 15;
 }

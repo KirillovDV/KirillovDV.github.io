@@ -21,19 +21,11 @@ test("the Accord Manual landing resolves static assets from the repository root"
   assert.match(landingPage, /src="\.\.\/Static\/accord-manual\.js"/);
 });
 
-test("the home page links to Accord Manual from the social links", () => {
-  const homePage = readFileSync(join(root, "index.html"), "utf8");
-
-  assert.ok(existsSync(join(root, "Static", "accord-manual-glyph-transparent.png")));
-  assert.match(homePage, /href="\/accord-manual\/"/);
-  assert.match(homePage, /src="\.\/Static\/accord-manual-glyph-transparent\.png"/);
-  assert.match(homePage, /alt="Accord Manual"/);
-});
-
-test("Cue follows Accord Manual in the home page icon row", () => {
+test("the home page icon row links to Cue without linking to Accord Manual", () => {
   const homePage = readFileSync(join(root, "index.html"), "utf8");
   const icons = homePage.match(/<div class="CenteredContainer">([\s\S]*?)<\/div>/)[1];
-  assert.match(icons, /href="\/accord-manual\/"[^>]*><img [^>]*><\/a>\s*<a href="\/cue\/"/);
+  assert.doesNotMatch(icons, /href="\/accord-manual\/"/);
+  assert.match(icons, /href="\/cue\/"/);
   assert.match(icons, /src="\.\/Static\/cue-glyph\.svg" alt="Cue"/);
   const glyph = readFileSync(join(root, "Static", "cue-glyph.svg"), "utf8");
   assert.match(glyph, /fill="white"/);
