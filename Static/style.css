@@ -46,23 +46,34 @@ body {
 }
 
 .CenteredContainer {
-  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.CenteredContainer > a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: min(1.5vw, 10px);
 }
 
 .ContactImage {
-  width: 50px;
-  height: 50px;
-  padding-left: 8px;
-  padding-right: 8px;
+  width: min(9.5vw, 50px);
+  height: min(9.5vw, 50px);
 }
 
-.ContactImage:hover {
-  transform: scale(1.2); /* (150% zoom - Note: if the zoom is too large, it will go outside of the viewport) */
+.CenteredContainer > a:is(:hover, :focus-visible) .ContactImage {
+  transform: scale(1.2);
 }
 
 .AccordManualImage {
-  width: 84px;
+  width: min(16vw, 84px);
   object-fit: contain;
+}
+
+.CueImage {
+  border-radius: 23%;
 }
 
 

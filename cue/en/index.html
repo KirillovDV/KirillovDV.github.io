@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8f3">
+  <title>Cue — Voice-controlled teleprompter for iPhone and iPad</title>
+  <meta name="description" content="Read your script and record video on iPhone or iPad. Cue follows your voice or scrolls at a set pace. Try a timer demo in your browser.">
+  <link rel="icon" href="../assets/icon.png">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <link rel="alternate" hreflang="ru" href="../index.html">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="stylesheet" href="../assets/cue.css">
+  <script src="../assets/cue.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast wrap">
+    <a class="wordmark" href="#top" aria-label="Cue home"><img src="../assets/icon.png" width="42" height="42" alt="">cue</a>
+    <nav class="nav" id="navigation" aria-label="Main navigation">
+          <a href="#features">Features</a>
+          <a href="#support">Support</a>
+          <a href="#privacy">Privacy</a>
+    </nav>
+    <div class="switches">
+      <nav class="languages" aria-label="Language">
+        <a href="../index.html" lang="ru" hreflang="ru" aria-label="Русский" data-alternate>RU</a>
+        <a href="index.html" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a>
+      </nav>
+      <button type="button" class="menu-toggle" aria-controls="navigation" aria-expanded="false" aria-label="Menu" hidden><svg class="ico menu" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 8h18M3 16h18"/></svg><svg class="ico slash" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap">
+      <div class="pitch">
+        <h1>A teleprompter<br>that <span class="spoken">listens.<svg class="ico wave" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path stroke-width="2.8" d="M2 10v4m5-9v14m5-17v20m5-15v10m5-8v6"/></svg></span></h1>
+        <p>Look into the lens and speak at your own pace. Cue scrolls as you talk and waits when you pause.</p>
+        <div class="actions">
+          <button type="button" class="primary" id="demo-open" aria-haspopup="dialog" hidden><svg class="ico play" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" d="M5.5 4.1c0-1.6 1.6-2.4 3-1.6l12.4 7.7c1.4.86 1.4 2.74 0 3.6L8.5 21.5c-1.4.8-3 0-3-1.6z"/></svg>Try the demo</button>
+          <noscript><a class="primary" href="#features">Features<svg class="ico forward" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></noscript>
+          <span class="compatibility"><svg class="ico device" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="2.5" width="15" height="19" rx="2.4"/><path d="M6.7 18.7h3.4"/><rect x="13.5" y="8" width="8.7" height="13.5" rx="1.5" fill="var(--paper)"/><path d="M17 19.5h1.8"/></svg><span>iPhone and iPad<small>iOS / iPadOS 17+</small></span></span>
+        </div>
+      </div>
+      <div class="phones">
+        <div class="phone library-phone">
+          <img src="../assets/phone-en-library.webp" width="864" height="1878" alt="The Cue script library on iPhone">
+        </div>
+        <div class="phone camera-phone">
+          <img src="../assets/phone-en-camera.webp" fetchpriority="high" width="900" height="1957" alt="A presenter reading a script in Cue’s camera view">
+        </div>
+      </div>
+    </section>
+    <section id="features" class="showcase" aria-labelledby="features-title">
+      <div class="wrap">
+        <h2 id="features-title">From script to screen</h2>
+        <div class="tour">
+          <div class="modes">
+            <details class="mode" name="feature" data-image="../assets/pad-en-voice.webp" data-alt="The active line highlighted on an iPad in Voice mode" open>
+              <summary><svg class="ico voice" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M2 10v4m4-8v12m4-15v18m4-13v8m4-11v14m4-9v4"/></svg>Voice scrolling<svg class="ico plus" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14m-7-7v14"/></svg></summary>
+              <p>Cue follows your voice and highlights the line you’re reading. Skip notes in square brackets and pick up with the next sentence.</p>
+            </details>
+            <details class="mode" name="feature" data-image="../assets/pad-en-camera.webp" data-alt="The script above a presenter in the camera viewfinder">
+              <summary><svg class="ico camera" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="5.5" width="13.5" height="13" rx="2.7"/><path d="m15.5 10 5.2-3.45c.78-.52 1.3-.23 1.3.64v9.62c0 .87-.52 1.16-1.3.64L15.5 14"/></svg>Record with the prompter<svg class="ico plus" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14m-7-7v14"/></svg></summary>
+              <p>Move the script close to the lens and start recording. You can see the words in the viewfinder. Your audience sees just the video.</p>
+            </details>
+            <details class="mode" name="feature" data-image="../assets/pad-en-pace.webp" data-alt="Target duration and countdown settings">
+              <summary><svg class="ico pace" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="13.3" r="8.5"/><path d="M10 2h4m-2 0v2m6.5 3 2-2M12 13.5l3-4.5"/></svg>Timer and pace<svg class="ico plus" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14m-7-7v14"/></svg></summary>
+              <p>Set a target duration or choose a speed from 40 to 320 words per minute. A countdown gives you time to get ready.</p>
+            </details>
+            <details class="mode" name="feature" data-image="../assets/pad-en-mirror.webp" data-alt="A preview of mirrored text for a glass teleprompter">
+              <summary><svg class="ico mirror" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2v20M8.5 5 2 18h6.5ZM15.5 5 22 18h-6.5Z"/></svg>Mirror mode<svg class="ico plus" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14m-7-7v14"/></svg></summary>
+              <p>Using a beam splitter? Flip the text horizontally, vertically or both. The controls stay where you expect them.</p>
+            </details>
+            <details class="mode" name="feature" data-image="../assets/pad-en-library.webp" data-alt="The script library and editor side by side on iPad">
+              <summary><svg class="ico library" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 18a4.6 4.6 0 0 1-.5-9.1 6.95 6.95 0 0 1 13.5.3A4.4 4.4 0 1 1 18 18z"/></svg>Scripts in iCloud<svg class="ico plus" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14m-7-7v14"/></svg></summary>
+              <p>Write on your Mac and save a .txt file in the Cue folder in iCloud Drive. Open the script on your iPhone or iPad with the same Apple Account.</p>
+            </details>
+          </div>
+          <div class="tablet">
+            <img src="../assets/pad-en-voice.webp" width="1440" height="993" loading="lazy" alt="The active line highlighted on an iPad in Voice mode">
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="help wrap" id="support" aria-labelledby="support-title">
+      <div class="contact">
+        <h2 id="support-title">Support</h2>
+        <p>Have a question or found a bug? Get in touch with the developer of Cue.</p>
+        <address>
+          <strong>Denis Kirillov</strong>
+          <a href="mailto:mail@deniskirillov.com?subject=Cue"><svg class="ico mail" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>mail@deniskirillov.com</a>
+          <a href="https://t.me/KirillovDV"><svg class="ico send" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m2 10 19-7-3.8 18-6-5-3.2 2.5V14l8-7-10 6z"/></svg>Telegram · @KirillovDV</a>
+        </address>
+        <a class="more" href="support/index.html">Visit support<svg class="ico forward" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+      </div>
+      <div class="questions">
+        <h3>Frequently asked questions</h3>
+        <details>
+          <summary>How do I rehearse my first script?<svg class="ico plus" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14m-7-7v14"/></svg></summary>
+          <p>Open “Welcome to Cue” or tap New to add your own script. Choose Prompter → Prompter only, then tap Play. Tap the text to pause.</p>
+        </details>
+        <details>
+          <summary>Why isn’t the text following my voice?<svg class="ico plus" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14m-7-7v14"/></svg></summary>
+          <p>Check that Cue can use the microphone and speech recognition in your device settings. In Voice mode, choose the script language and tap Play. If recognition is unavailable, switch to Timer.</p>
+        </details>
+        <details>
+          <summary>Where is my recording?<svg class="ico plus" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14m-7-7v14"/></svg></summary>
+          <p>After recording, tap Save to Photos or Share. If you chose Later, open the camera in the same script to find the take. Save any takes you want to keep before deleting a script.</p>
+        </details>
+        <details>
+          <summary>How do I bring a script over from my Mac?<svg class="ico plus" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14m-7-7v14"/></svg></summary>
+          <p>Sign in with the same Apple Account on both devices, enable iCloud Drive and open Cue. In Finder, save a plain UTF-8 .txt file up to 4 MB directly in iCloud Drive → Cue. Finder may call the folder CuePrompter. In the app, go to Settings → iCloud → Refresh.</p>
+        </details>
+        <details>
+          <summary>Can I read without a microphone?<svg class="ico plus" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14m-7-7v14"/></svg></summary>
+          <p>Yes. Choose Prompter only and switch to Timer. Timed scrolling works without the microphone, camera or speech recognition.</p>
+        </details>
+      </div>
+    </section>
+    <section class="privacy wrap" id="privacy" aria-labelledby="privacy-title">
+      <div>
+        <h2 id="privacy-title"><svg class="ico shield" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m12 2 8 3v6c0 5-4 9-8 11-4-2-8-6-8-11V5z"/><path d="m8.5 11.8 2.4 2.4 4.7-4.7"/></svg>Privacy</h2>
+        <p>Cue has no ads or trackers. Voice scrolling uses on-device speech recognition when available. If audio needs to go to Apple, Cue asks for permission for that take first.</p>
+      </div>
+      <a class="outline" href="privacy/index.html">Privacy Policy<svg class="ico forward" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+    </section>
+    <dialog id="demo" aria-labelledby="demo-title">
+      <div class="reader">
+        <header>
+          <h2 id="demo-title">Demo · Timer</h2>
+          <button id="edit" aria-label="Edit script" title="Edit script"><svg class="ico edit" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 4H5a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2h13a2 2 0 0 0 2-2v-7M10 14l.6-3L19 2.6a1.3 1.3 0 0 1 1.9 0l.5.5a1.3 1.3 0 0 1 0 1.9L13 13.4Z"/></svg></button>
+          <button id="mirror" aria-pressed="false" aria-label="Mirror horizontally" title="Mirror text"><svg class="ico mirror" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2v20M8.5 5 2 18h6.5ZM15.5 5 22 18h-6.5Z"/></svg></button>
+          <button id="close" aria-label="Close"><svg class="ico slash" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+        </header>
+        <div class="viewport">
+          <div class="lines"></div>
+          <div class="guide" aria-hidden="true"></div>
+        </div>
+        <form class="writer" hidden>
+          <label for="script">Rehearsal script</label>
+          <textarea id="script" maxlength="5000" required spellcheck="false" autocomplete="off">The streetlights are on. The sky is still blue.
+I have about ten minutes to photograph this bridge. Any longer and the fine wires above the tram tracks will disappear into the dark.
+Photographers call this the blue hour. To see how much time I have left, I look across the river.
+See those three windows on the top floor? As long as I can see the sunset reflected in the glass, I can take my time finding a spot. Once I can make out the bookshelves inside, I need to start shooting.</textarea>
+          <small>Your script stays in this tab until you reload the page.</small>
+          <div><button type="button" id="cancel">Cancel</button><button class="start" type="submit">Read</button></div>
+        </form>
+        <div class="transport">
+          <div class="seek">
+            <span id="elapsed">00:00</span>
+            <input type="range" id="position" min="0" max="1000" value="0" aria-label="Script position">
+            <span id="remaining"></span>
+          </div>
+          <div class="controls">
+            <select id="speed" aria-label="Words per minute">
+              <option value="40">40 wpm</option>
+              <option value="80">80 wpm</option>
+              <option value="100">100 wpm</option>
+              <option value="130" selected>130 wpm</option>
+              <option value="160">160 wpm</option>
+              <option value="200">200 wpm</option>
+              <option value="260">260 wpm</option>
+              <option value="320">320 wpm</option>
+            </select>
+            <button id="reset" aria-label="Rewind" title="Rewind"><svg class="ico reset" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 4v6h6M3.5 9.2a9 9 0 1 1 1 8"/></svg></button>
+            <button class="start" id="play" data-play="Play" data-pause="Pause" data-replay="Replay"><svg class="ico play" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" d="M5.5 4.1c0-1.6 1.6-2.4 3-1.6l12.4 7.7c1.4.86 1.4 2.74 0 3.6L8.5 21.5c-1.4.8-3 0-3-1.6z"/></svg><svg class="ico pause" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path stroke-width="5.2" d="M7 5v14M17 5v14"/></svg><span></span></button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <a class="wordmark" href="#top" aria-label="Cue home"><img src="../assets/icon.png" width="42" height="42" alt="">cue</a>
+      <a class="credit" href="https://deniskirillov.com/">© 2026 Denis Kirillov</a>
+      <a href="support/index.html">Support</a>
+      <a href="privacy/index.html">Privacy Policy</a>
+      <a class="to-top" aria-label="Back to top" href="#top"><svg class="ico up" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

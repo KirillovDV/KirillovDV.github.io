@@ -30,6 +30,24 @@ test("the home page links to Accord Manual from the social links", () => {
   assert.match(homePage, /alt="Accord Manual"/);
 });
 
+test("Cue follows Accord Manual in the home page icon row", () => {
+  const homePage = readFileSync(join(root, "index.html"), "utf8");
+  const icons = homePage.match(/<div class="CenteredContainer">([\s\S]*?)<\/div>/)[1];
+  assert.match(icons, /href="\/accord-manual\/"[^>]*><img [^>]*><\/a>\s*<a href="\/cue\/"/);
+  assert.match(icons, /src="\.\/cue\/assets\/icon\.png" alt="Cue"/);
+  assert.ok(existsSync(join(root, "cue", "assets", "icon.png")));
+});
+
+test("Cue publishes a landing page, support and privacy policy in both languages", () => {
+  for (const [locale, directory] of [["ru", "cue"], ["en", "cue/en"]]) {
+    for (const route of ["", "support", "privacy"]) {
+      const page = readFileSync(join(root, directory, route, "index.html"), "utf8");
+      assert.match(page, new RegExp('<html lang="' + locale + '"'));
+      assert.match(page, /mailto:mail@deniskirillov\.com/);
+    }
+  }
+});
+
 test("the Check my CV button opens the web CV page", () => {
   const homePage = readFileSync(join(root, "index.html"), "utf8");
 
