@@ -331,3 +331,32 @@ footer { background: var(--soft) }
   :root { scroll-behavior: auto }
   *, *::before, *::after { transition: none !important; animation: none !important }
 }
+
+.gallery-stage { position: relative; touch-action: pan-y }
+.gallery-stage[data-device=iphone] { min-height: 404px }
+.gallery:has(.gallery-arrow:not([hidden])) .device-frame { width: calc(100% - 100px) }
+.gallery:has(.gallery-arrow:not([hidden])) .gallery-stage[data-device=iphone] .device-frame {
+  width: min(55%, 180px);
+}
+.gallery-arrow {
+  position: absolute;
+  top: 50%;
+  translate: 0 -50%;
+  width: 44px;
+  height: 44px;
+  z-index: 1;
+  border: 1px solid #656a62;
+  border-radius: 50%;
+  background: #262926;
+}
+.gallery-arrow[data-slide=prev] { left: 0 }
+.gallery-arrow[data-slide=next] { right: 0 }
+.gallery-arrow:hover { color: var(--lime); border-color: var(--lime) }
+.gallery-caption { margin-top: 12px; text-align: center; color: var(--paper); font-size: 16px }
+.gallery-dots { display: flex; justify-content: center; margin-top: 3px }
+.gallery-dots button { width: 30px; height: 44px }
+.gallery-dots button::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: #8c9288 }
+.gallery-dots button[aria-pressed=true]::before { background: var(--lime) }
+@media (max-width: 760px) {
+  .gallery-stage { min-height: 245px }
+}

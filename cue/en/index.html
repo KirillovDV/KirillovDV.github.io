@@ -84,10 +84,14 @@
               <button type="button" data-device="iphone" aria-pressed="false" aria-controls="feature-preview">iPhone</button>
             </div>
             <div class="gallery-stage" data-device="ipad">
+              <button type="button" class="gallery-arrow" data-slide="prev" aria-label="Previous screenshot" aria-controls="feature-preview" hidden><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
               <div class="device-frame" id="feature-preview">
                   <img src="../assets/pad-en-voice.webp" width="1440" height="993" loading="lazy" alt="The active line highlighted in Voice mode">
               </div>
+              <button type="button" class="gallery-arrow" data-slide="next" aria-label="Next screenshot" aria-controls="feature-preview" hidden><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
             </div>
+            <p class="gallery-caption" aria-live="polite" hidden></p>
+            <div class="gallery-dots" role="group" aria-label="Choose a screenshot" hidden></div>
           </div>
         </div>
       </div>
